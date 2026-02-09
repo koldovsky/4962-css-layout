@@ -14,8 +14,8 @@
   --border-color: #000000;
   --accent-color: #a5c7cf;
   --background-color: white;
-  scroll-behavior: smooth;
   font-family: "DotGothic16", sans-serif;
+  scroll-behavior: smooth;
   background-color: var(--background-color);
   color: var(--text-color);
 }
